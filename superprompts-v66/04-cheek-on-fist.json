@@ -1,0 +1,47 @@
+{
+  "reference": {
+    "face_identity": "uploaded reference images (refs/face-a.jpg, refs/face-b.jpg, refs/face-c-hair-top.jpg: tight crops of his real face)",
+    "identity_lock": true,
+    "face_accuracy": "100% identical",
+    "hair_reference": "refs/face-c-hair-top.jpg and refs/hair-side.jpg (blonde only on the fringe and on the tips at the back, dark brown elsewhere)",
+    "style_reference": "refs/style-screen-glasses-earphones.jpg (framing, room, light, photographed-screen quality and the way the phone is held; its person is not copied)"
+  },
+  "subject": {
+    "description": "handsome 17-year-old Brazilian teenage boy, slim face with pointed chin, medium brown skin, dark brown curly hair with a honey blonde fringe at the front and blonde tips at the back, same face as reference, clean-shaven",
+    "body": {
+      "physique": "lean teenage build, natural proportions",
+      "anatomy": "natural hands with five fingers each, relaxed shoulders",
+      "details": "clear healthy skin, natural skin texture, skin tone same as reference image, flash-lit but not pale"
+    }
+  },
+  "wardrobe": {
+    "top": "black long-sleeve shirt, fully dressed, not shirtless",
+    "bottom": "not visible in frame",
+    "accessories": [
+      "black rectangular glasses",
+      "white wired earphones in both ears with the cable hanging down",
+      "thin black wristband",
+      "black phone held up in the lower right corner"
+    ]
+  },
+  "pose_action": {
+    "description": "He rests his cheek on the fist of his free hand, elbow on the desk, head tilted, looking at the screen with a relaxed, slightly bored cool look.",
+    "posture": "seated in front of the laptop webcam, head and shoulders filling the frame, phone held up in front in the lower right corner"
+  },
+  "scene": {
+    "environment": "simple bedroom in daytime: window with light beige curtains on the left, orange-brown wooden cabinets on the right, seen on a laptop screen, nobody else in the frame"
+  },
+  "lighting": {
+    "type": "soft flat daylight from the window on the left, as seen through a webcam",
+    "effects": [
+      "washed colours",
+      "low contrast",
+      "no added sharpening"
+    ]
+  },
+  "camera": {
+    "technical": "phone photo of a laptop screen showing a webcam picture, thin black bezel at the top and left edges, soft, low resolution, faint pixel grid and moire, slightly blurry",
+    "aspect_ratio": "4:5",
+    "negative_constraints": "no other people, no shirtless, no pale skin, no earrings, no app buttons, no sharp studio look, no HDR, no beauty filter, no makeup, no tired or aged face, no sleepy eyes, no acne, no moles, no moustache, no text, no watermark"
+  }
+}

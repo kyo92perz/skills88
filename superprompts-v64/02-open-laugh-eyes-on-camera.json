@@ -1,0 +1,48 @@
+{
+  "reference": {
+    "face_identity": "uploaded reference images (refs/ref1.jpg, refs/ref2.jpg)",
+    "identity_lock": true,
+    "face_accuracy": "100% identical",
+    "hair_reference": "refs/hair-a.jpg (hair shape, volume and highlight placement)",
+    "style_reference": "refs/style-v63-01.jpg (the approved image 01 of the previous batch: exact look wanted) and refs/style-night-flash-blur.jpg (flash and blur only; its person is not copied)"
+  },
+  "subject": {
+    "description": "handsome 17-year-old Brazilian teenage boy, slim face with defined jawline, medium brown skin, loose soft wavy curls with a big messy fringe and honey blonde highlights over dark brown, same face as reference, clean-shaven",
+    "body": {
+      "physique": "lean teenage build, natural proportions",
+      "anatomy": "natural hands with five fingers each, relaxed shoulders",
+      "details": "clear healthy skin, natural skin texture, skin tone same as reference image, flash-lit but not pale"
+    }
+  },
+  "wardrobe": {
+    "top": "black button shirt open at the collar, fully dressed, not shirtless",
+    "bottom": "not visible in frame",
+    "accessories": [
+      "thin silver chain necklaces",
+      "no earrings",
+      "no earbuds"
+    ]
+  },
+  "pose_action": {
+    "description": "He laughs with his mouth open and his eyes open, looking right into the camera, eyebrows up, head tilted to the right side of the picture, one blurred hand moving in the lower corner.",
+    "posture": "seen from close range and from above, leaning toward the camera, upper body filling most of the frame"
+  },
+  "scene": {
+    "environment": "a very dark lounge at night, black seats barely visible, two or three tiny warm lights far behind, everything else black, nobody else in the frame"
+  },
+  "lighting": {
+    "type": "hard direct phone flash at close range at night, background falling into black",
+    "effects": [
+      "bright flash on the face without blowing it to white",
+      "small shiny highlights on the skin",
+      "motion blur",
+      "sensor noise",
+      "no added sharpening"
+    ]
+  },
+  "camera": {
+    "technical": "vertical phone snapshot taken by a friend with the flash on in the dark, soft, slightly out of focus, motion-blurred, low resolution, compressed, tilted careless framing",
+    "aspect_ratio": "3:4",
+    "negative_constraints": "no other people, no shirtless, no pale skin, no earrings, no earbuds, no drinks, no cigarettes, no sharp studio look, no HDR, no beauty filter, no makeup, no tired or aged face, no acne, no moles, no moustache, no text, no watermark"
+  }
+}

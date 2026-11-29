@@ -1,0 +1,47 @@
+{
+  "reference": {
+    "face_identity": "uploaded reference images (refs/face-a.jpg, refs/face-b.jpg, refs/face-c-hair-top.jpg: tight crops of his real face)",
+    "identity_lock": true,
+    "face_accuracy": "100% identical",
+    "hair_reference": "refs/face-c-hair-top.jpg and refs/ref2.jpg (dark brown curly hair, blonde only on the front fringe and on the tips at the back)",
+    "style_reference": "refs/style-night-street-selfie.jpg (framing, low angle, place, darkness, light, low-light phone quality and outfit; its person is not copied)"
+  },
+  "subject": {
+    "description": "handsome 17-year-old Brazilian teenage boy, slim face with pointed chin, warm medium brown skin, dark brown curly hair with a dark honey blonde fringe at the front (not all blonde, dark top and sides), same face as reference, clean-shaven",
+    "body": {
+      "physique": "lean teenage build, natural proportions",
+      "anatomy": "natural hands with five fingers each, relaxed shoulders",
+      "details": "clear healthy skin, natural skin texture, same brown skin tone as the reference, not lightened, not greasy"
+    }
+  },
+  "wardrobe": {
+    "top": "black hoodie under an open dark navy varsity jacket, fully dressed, not shirtless",
+    "bottom": "not visible in frame",
+    "accessories": [
+      "no glasses",
+      "no earrings",
+      "no earphones"
+    ]
+  },
+  "pose_action": {
+    "description": "He looks straight into the camera with a calm, serious, confident stare, eyes open, head straight, lips relaxed and closed.",
+    "posture": "standing outside at night, holding the phone low at chest height for a front-camera selfie, seen from the chest up"
+  },
+  "scene": {
+    "environment": "outside a house at night: plain light grey painted wall behind him, dark roof edge crossing the top of the frame, one orange sodium street lamp with a hazy flare high above, black sky with thin wires, nobody else in the frame"
+  },
+  "lighting": {
+    "type": "weak cool white phone-screen glow on his face plus dim orange street light, no flash",
+    "effects": [
+      "deep shadows",
+      "muted colours",
+      "low-light noise",
+      "hazy lamp flare"
+    ]
+  },
+  "camera": {
+    "technical": "front-camera phone selfie at night from a low angle, like a frame of a phone video, soft, noisy, slightly smeared detail, not sharp",
+    "aspect_ratio": "9:16",
+    "negative_constraints": "no other people, no shirtless, no pale skin, no all-blonde hair, no blonde hair at the sides, no straight hair, no hair over the eyes, no glasses, no earrings, no flash, no daylight, no sharp studio look, no HDR, no beauty filter, no makeup, no wet or greasy skin, no tired or aged face, no sleepy eyes, no acne, no moles, no moustache, no readable text, no logos, no watermark"
+  }
+}
