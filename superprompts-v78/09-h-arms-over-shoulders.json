@@ -1,0 +1,47 @@
+{
+  "reference": {
+    "face_identity": "uploaded reference images (refs/face-d-frontal.jpg, refs/face-a.jpg, refs/face-b.jpg, refs/face-c-hair-top.jpg, refs/ref2.jpg: crops of his real photos)",
+    "identity_lock": true,
+    "face_accuracy": "100% identical",
+    "hair_reference": "refs/face-c-hair-top.jpg and refs/ref2.jpg (dark brown curly hair, blonde only on the front fringe and on the tips at the back)",
+    "style_reference": "refs/style-fitting-room.jpg (place, phone) and, for 02-10, refs/style-v78-friends.jpg (the two friends to keep identical)"
+  },
+  "subject": {
+    "description": "handsome 17-year-old Brazilian teenage boy, soft youthful face with full cheeks and slim pointed chin, warm medium brown skin, dark brown curly hair with a honey blonde fringe at the front, exactly the face of the reference; on the right of a group of three with two invented friends who look clearly different from him (one tall with dark skin and a short fade, one shorter with light skin and straight hair)",
+    "body": {
+      "physique": "lean teenage build, natural proportions",
+      "anatomy": "natural hands with five fingers each, relaxed shoulders",
+      "details": "clear healthy skin, natural skin texture, same brown skin tone as the reference, not lightened, not greasy"
+    }
+  },
+  "wardrobe": {
+    "top": "all three wear the same clothes: plain black long-sleeved button-up dress shirt, top button open; fully dressed",
+    "bottom": "black dress trousers",
+    "accessories": [
+      "no glasses",
+      "no earrings",
+      "no earbuds",
+      "no necklace"
+    ]
+  },
+  "pose_action": {
+    "description": "The friend in the middle has his arms over the shoulders of the other two, one hand hanging over each shoulder, and all three grin at the mirror; his free hand is in his pocket.",
+    "posture": "group mirror selfie in a fitting room, three boys very close together filling the frame, seen from the waist up, he holds the phone at chest height, no face covered, all eyes open"
+  },
+  "scene": {
+    "environment": "small clothing-store fitting-room cabin: heavy black curtain on a rail with metal rings behind them, smooth light grey walls, metal hook with an empty hanger on the side wall, mirror with faint smudges, exactly three people"
+  },
+  "lighting": {
+    "type": "warm white shop ceiling light from above, flat and a little dim, no flash",
+    "effects": [
+      "soft shadows under the chin",
+      "slightly dull colours",
+      "fine sensor noise in the dark areas"
+    ]
+  },
+  "camera": {
+    "technical": "hand-held mirror selfie with the rear camera of a cheap mid-range Android smartphone in automatic mode: slightly soft, visible noise in the dark areas, slightly blown white shirt, slightly tilted and off-centre frame, ordinary unedited snapshot",
+    "aspect_ratio": "4:3",
+    "negative_constraints": "no fourth person, no identical faces, no clone of the main boy, no shirtless, no pale skin, no all-blonde hair, no blonde hair on the friends, no glasses, no earrings, no earbuds, no flash, no studio look, no portrait-mode blur, no beauty filter, no plastic skin, no makeup, no greasy skin, no tired or aged faces, no acne, no moustache, no readable text, no logos, no watermark, no phone covering a face, no extra fingers, no extra arms, no tie, no closed eyes, no perfectly symmetric composition, no wide view of the room, no ceiling lamps, no glossy render look, no white shirt, no friend who looks like the main boy, no curly or blonde hair on the friends, no phone in a friend's hand"
+  }
+}

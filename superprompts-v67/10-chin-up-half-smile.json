@@ -1,0 +1,47 @@
+{
+  "reference": {
+    "face_identity": "uploaded reference images (refs/face-a.jpg, refs/face-b.jpg, refs/face-c-hair-top.jpg: tight crops of his real face)",
+    "identity_lock": true,
+    "face_accuracy": "100% identical",
+    "hair_reference": "refs/face-c-hair-top.jpg and refs/ref2.jpg (dark brown curly hair, blonde only on the front fringe and on the tips at the back)",
+    "style_reference": "refs/style-screen-glasses-earphones.jpg (framing, room, light, photographed-screen quality and the way the phone is held; its person is not copied)"
+  },
+  "subject": {
+    "description": "handsome 17-year-old Brazilian teenage boy, slim face with pointed chin, warm medium brown skin, dark brown curly hair with a dark honey blonde fringe at the front (not all blonde, dark top and sides), same face as reference, clean-shaven",
+    "body": {
+      "physique": "lean teenage build, natural proportions",
+      "anatomy": "natural hands with five fingers each, relaxed shoulders",
+      "details": "clear healthy skin, natural skin texture, same brown skin tone as the reference on face, forearm and hands, not lightened"
+    }
+  },
+  "wardrobe": {
+    "top": "black long-sleeve shirt, fully dressed, not shirtless",
+    "bottom": "not visible in frame",
+    "accessories": [
+      "thin black rectangular glasses with clear lenses and no glare",
+      "white wired earphones in both ears with the cable hanging down",
+      "thin black wristband",
+      "black phone held up in the lower right corner"
+    ]
+  },
+  "pose_action": {
+    "description": "His chin is lifted a little and he looks at the screen down his nose with a confident half smile, lips closed, face straight to the webcam, his other forearm crossed in front of his chest.",
+    "posture": "seated a little closer to the laptop webcam than in the style reference, face big and fully visible, phone held up in front in the lower right corner"
+  },
+  "scene": {
+    "environment": "simple bedroom in daytime: window with light beige curtains on the left, orange-brown wooden cabinets on the right, seen on a laptop screen, nobody else in the frame"
+  },
+  "lighting": {
+    "type": "soft flat daylight from the window on the left, as seen through a webcam",
+    "effects": [
+      "washed colours",
+      "low contrast",
+      "no added sharpening"
+    ]
+  },
+  "camera": {
+    "technical": "phone photo of a laptop screen showing a webcam picture, only a thin strip of black bezel at the top and left edges, soft, low resolution, faint pixel grid and moire, slightly blurry",
+    "aspect_ratio": "4:5",
+    "negative_constraints": "no other people, no shirtless, no pale skin, no all-blonde hair, no blonde hair at the sides, no glare on the glasses, no hair over the eyes, no earrings, no app buttons, no sharp studio look, no HDR, no beauty filter, no makeup, no tired or aged face, no sleepy eyes, no acne, no moles, no moustache, no text, no watermark"
+  }
+}

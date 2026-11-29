@@ -1,0 +1,47 @@
+{
+  "reference": {
+    "face_identity": "uploaded reference images (refs/face-a.jpg, refs/face-b.jpg, refs/face-c-hair-top.jpg: tight crops of his real face)",
+    "identity_lock": true,
+    "face_accuracy": "100% identical",
+    "hair_reference": "refs/face-c-hair-top.jpg and refs/ref2.jpg (dark brown curly hair, blonde only on the front fringe and on the tips at the back)",
+    "style_reference": "refs/style-fitting-room.jpg (crop of the fitting-room mirror selfie he sent: place, kind of photo, black phone and black shirt to match; only him, no friends)"
+  },
+  "subject": {
+    "description": "handsome 17-year-old Brazilian teenage boy, slim face with pointed chin, warm medium brown skin, dark brown curly hair with a dark honey blonde fringe at the front (not all blonde, dark top and sides), same face as reference, clean-shaven",
+    "body": {
+      "physique": "lean teenage build, natural proportions",
+      "anatomy": "natural hands with five fingers each, relaxed shoulders",
+      "details": "clear healthy skin, natural skin texture, same brown skin tone as the reference, not lightened, not greasy"
+    }
+  },
+  "wardrobe": {
+    "top": "plain black long-sleeved button-up dress shirt, top button open, fully dressed, not shirtless",
+    "bottom": "black dress trousers",
+    "accessories": [
+      "no glasses",
+      "no earrings",
+      "no earbuds",
+      "no necklace"
+    ]
+  },
+  "pose_action": {
+    "description": "He stands and is seen from the thighs up. He holds the phone a little lower, in front of his chest; his chin is slightly raised and he looks at his reflection with a confident face and no smile, his free arm hanging relaxed with the thumb hooked in his trouser pocket.",
+    "posture": "mirror selfie in a fitting room, phone held in one hand at chest height beside his face, face fully visible"
+  },
+  "scene": {
+    "environment": "small clothing-store fitting-room cabin: heavy black curtain on a rail with metal rings behind him, smooth light grey walls, metal hook with an empty hanger on the side wall, mirror with faint smudges, nobody else"
+  },
+  "lighting": {
+    "type": "warm white shop ceiling light from above, flat and a little dim, no flash",
+    "effects": [
+      "soft shadows under the chin",
+      "slightly dull colours",
+      "fine sensor noise in the dark areas"
+    ]
+  },
+  "camera": {
+    "technical": "mirror selfie with a mid-range Android smartphone in automatic mode, small sensor indoors: watercolour-like noise reduction smear, fine even noise, mild edge sharpening, slightly warm automatic white balance, not crisp",
+    "aspect_ratio": "3:4",
+    "negative_constraints": "no other people, no friends, no shirtless, no pale skin, no all-blonde hair, no blonde hair at the sides, no straight hair, no hair over the eyes, no glasses, no earrings, no earbuds, no necklace, no flash, no sharp studio look, no HDR, no portrait-mode blur, no beauty filter, no makeup, no wet or greasy skin, no tired or aged face, no sleepy eyes, no acne, no moles, no moustache, no readable text, no logos, no watermark, no phone covering the face, no extra fingers, no tie"
+  }
+}
